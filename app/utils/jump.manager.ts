@@ -11,5 +11,13 @@ export class JumpManager {
     static JumpMediaDetail(id: string) {
         navigateTo(`/time/info/${id}`)
     }
+
+    static JumpPeople(id: string) {
+        navigateTo(`/people/${id}`)
+    }
+
+    static JumpSearch(mediaType: string) {
+        navigateTo(`/search/${mediaType}`)
+    }
 }
     

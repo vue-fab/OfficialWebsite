@@ -28,53 +28,100 @@
         </div>
         <div class="detail-page-content">
             <div class="detail-page-content-main">
-                    <div class="detail-page-content-main-slider">
-                        <div class="detail-page-content-main-slider-cover"></div>
-                    </div>
-                    <div class="detail-page-content-main-info">
-                        <div class="detail-page-content-main-info-content">
-                            <div class="detail-page-content-main-info-tag-info">
-                                <div v-for="(value, key) in tags" class="detail-page-content-main-info-tag-info-item">
-                                    <div class="detail-page-content-main-info-tag-info-item-key">{{ key.toUpperCase() }}
-                                    </div>
-                                    <div class="detail-page-content-main-info-tag-info-item-value">
-                                        <template v-if="Array.isArray(value)">
-                                            {{ value.join(',') }}
-                                        </template>
-                                        <template v-else>
-                                            {{ value }}
-                                        </template>
-                                    </div>
+                <div class="detail-page-content-main-slider">
+                    <div class="detail-page-content-main-slider-cover"></div>
+                </div>
+                <div class="detail-page-content-main-info">
+                    <div class="detail-page-content-main-info-content">
+                        <div class="detail-page-content-main-info-tag-info">
+                            <div v-for="(value, key) in tags" class="detail-page-content-main-info-tag-info-item">
+                                <div class="detail-page-content-main-info-tag-info-item-key">{{ key.toUpperCase() }}
                                 </div>
-                            </div>
-                            <div class="detail-page-content-main-info-description">In a bet to prove whether ghosts or
-                                aliens exist, two high
-                                schoolers face terrifying paranormal threats, gain superpowers and maybe even fall in
-                                love?!
-                            </div>
-                        </div>
-                        <div class="detail-page-content-main-info-action">
-                            <div class="detail-page-content-main-info-action-item-button"
-                                v-for="(item, idx) in actionButton" :class="computedActionButtonStyle(idx)">
-                                <div class="detail-page-content-main-info-action-item-button-icon">
-                                    <component size="26" :is="item.icon" />
-                                </div>
-                                <div class="detail-page-content-main-info-action-item-button-text">
-                                    {{ item.text }}
+                                <div class="detail-page-content-main-info-tag-info-item-value">
+                                    <template v-if="Array.isArray(value)">
+                                        {{ value.join(',') }}
+                                    </template>
+                                    <template v-else>
+                                        {{ value }}
+                                    </template>
                                 </div>
                             </div>
                         </div>
+                        <div class="detail-page-content-main-info-description">In a bet to prove whether ghosts or
+                            aliens exist, two high
+                            schoolers face terrifying paranormal threats, gain superpowers and maybe even fall in
+                            love?!
+                        </div>
+                    </div>
+                    <div class="detail-page-content-main-info-action">
+                        <div class="detail-page-content-main-info-action-item-button"
+                            v-for="(item, idx) in actionButton" :class="computedActionButtonStyle(idx)">
+                            <div class="detail-page-content-main-info-action-item-button-icon">
+                                <component size="26" :is="item.icon" />
+                            </div>
+                            <div class="detail-page-content-main-info-action-item-button-text">
+                                {{ item.text }}
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div style="padding-left: 214px">
-                    <div style="font-size: 24px;">People You Follow</div>
+            </div>
+            <div style="padding-left: 214px;">
+                <div style="font-size: 24px;margin-bottom: 12px;display: flex;align-items: flex-end;">
+                    <div>Social</div>
+                    <div class="see-all-comments-text">查看全部评论</div>
                 </div>
-                <div style="padding-left: 214px">
-                    <div style="font-size: 24px;">People You Follow</div>
+            </div>
+            <div class="detail-page-comments">
+                <div class="detail-page-comments-item">
+                    <div class="detail-page-comments-item-user-info">
+                        <div class="detail-page-comments-item-user-info-cover">
+                            DA
+                        </div>
+                        <div class="detail-page-comments-item-user-info-info">
+                            <div class="detail-page-comments-item-user-info-info-title">大卫·科伦斯韦特 的评价</div>
+                            <div class="detail-page-comments-item-user-info-info-subtitle">Dreammak 写于 2025 年 08 月 09 日
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detail-page-comments-item-content">
+                        <div class="detail-page-comments-item-content-text">
+                            使用imax观看的话，当然是绝对的值回票价，在两小时的观影中可以获得绝佳的视听感受，不过就个人感觉来说相对较多场景的F1阶段，我可能更觉得开场时的戴通纳比赛在表现力上更合我的胃口。
+                            <br />
+                            <br />
+                            在剧情和部分逻辑上是使用了很多围场中的经典案例改编而成，这种程度的改变当然是可以被接受的，个人认为，作为一个商业片，带给观众的体验是超出预期的。
+                        </div>
+                    </div>
                 </div>
-                <div style="padding-left: 214px">
-                    <div style="font-size: 24px;">People You Follow</div>
+            </div>
+            <div style="padding-left: 214px;">
+                <div style="font-size: 24px;margin-bottom: 12px;">People You Follow</div>
+            </div>
+            <div style="padding-left: 214px;overflow-x: scroll;" class="actor-scroll-list">
+                <div class="detail-page-actor-infos">
+                    <div class="detail-page-actor-infos-item" @click="handleJumpPeople(item)" v-for="item in 12">
+                        <div class="detail-page-actor-infos-item-cover"></div>
+                        <div class="detail-page-actor-infos-item-info">
+                            <div class="detail-page-actor-infos-item-info-title">大卫·科伦斯韦特</div>
+                            <div class="detail-page-actor-infos-item-info-subtitle">Superman</div>
+                        </div>
+                    </div>
+                    <div style="width: 212px;height: 1px;flex: none;"></div>
                 </div>
+            </div>
+            <div style="padding-left: 214px;">
+                <div style="font-size: 24px;margin-bottom: 12px;">Season / Season 1</div>
+            </div>
+            <div class="detail-page-seasons">
+                <div class="detail-page-seasons-item" v-for="item in 12">
+                    <div class="detail-page-seasons-item-cover"></div>
+                    <div class="detail-page-seasons-item-info">
+                        <div class="detail-page-seasons-item-info-title">Season 1</div>
+                        <div class="detail-page-seasons-item-info-subtitle">21 Episodes</div>
+                    </div>
+                </div>
+                <div style="width: 212px;height: 1px;flex: none;"></div>
+            </div>
         </div>
     </div>
 </template>
@@ -122,6 +169,10 @@ const actionButton = [
     },
 ]
 
+const handleJumpPeople = (item: any) => {
+    JumpManager.JumpPeople(item)
+}
+
 const computedActionButtonStyle = (idx: number) => {
     return {
         'detail-page-content-main-info-action-item-button-1': idx === 0,
@@ -134,267 +185,16 @@ const computedActionButtonStyle = (idx: number) => {
 </script>
 
 <style lang="scss" scoped>
-.detail-page-banner {
-    height: 526px;
-    background-color: red;
-    width: 100vw;
+@use "./detail.scss";
+
+.see-all-comments-text {
+    font-size: 16px;
+    margin-bottom: 4px;
+    margin-left: 4px;
+    display: inline-block;
+    cursor: pointer;
 }
-
-.detail-page-banner-image {
-    height: 100%;
-    width: 100%;
-    overflow: hidden;
-    position: relative;
-    object-fit: cover;
-    overflow: hidden;
-
-    img {
-        width: 100%;
-    }
-
-    .detail-page-banner-image-content-info {
-        position: absolute;
-        bottom: 70px;
-        width: 72vw;
-        display: flex;
-        padding-left: 212px;
-        margin-left: 14vw;
-        flex-direction: row;
-        align-items: center;
-
-        .detail-page-banner-image-content-info-title {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            justify-content: center;
-        }
-
-        .detail-page-banner-image-content-info-title-name {
-            color: white;
-            font-size: 24px;
-            font-weight: bold;
-        }
-
-        .detail-page-banner-image-content-info-title-subtitle {
-            color: #999999;
-            font-weight: bold;
-            font-size: 12px;
-        }
-
-        .detail-page-banner-image-content-info-title-tag {
-            color: white;
-            border: 1px solid white;
-            padding: 0px 4px;
-            border-radius: 3px;
-            font-weight: bold;
-            font-size: 12px;
-        }
-    }
-
-    .detail-page-banner-image-overlay {
-        position: absolute;
-        bottom: 0;
-        width: 100%;
-        height: 60px;
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        background-color: rgba(0, 0, 0, 0.8);
-    }
-
-    .detail-page-banner-image-overlay-content {
-        width: 72vw;
-        height: 60px;
-        display: flex;
-        justify-content: flex-start;
-        margin: 0 auto;
-        padding-left: 212px;
-        align-items: center;
-    }
-}
-
-.detail-page-content {
-    position: absolute;
-    width: 72vw;
-    margin: 0 auto;
-    left: 14vw;
-    z-index: 7;
-}
-
-.detail-page-content-main {
-    display: flex;
-}
-.content-bottom-info {
-    padding: 12px;
-    padding-left: 212px;
-    .content-bottom-info-title {
-        font-size: 24px;
-    }
-}
-
-.detail-page-content-main-slider {
-    width: 200px;
-    flex: none;
-    position: sticky;
-    top: 300px;
-    transform: translateY(-200px);
-    background: red;
-    height: 300px;
-
-    .detail-page-content-main-slider-cover {
-        height: 100%;
-        width: 100%;
-        border: 2px solid white;
-        box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
-
-    }
-}
-
-.detail-page-content-main-info {
-    padding: 12px;
-    display: flex;
-    flex-direction: row;
-}
-
-.detail-page-content-main-info-content {
-    flex: 1;
-}
-
-.detail-page-content-main-info-action {
-    width: 260px;
-    flex: none;
-    display: flex;
-    flex-direction: column;
-
-    .detail-page-content-main-info-action-item-button {
-        height: 65px;
-        width: 100%;
-        margin-bottom: 12px;
-        display: flex;
-        cursor: pointer;
-    }
-
-    .detail-page-content-main-info-action-item-button-text {
-        line-height: 65px;
-        font-weight: bold;
-    }
-
-    .detail-page-content-main-info-action-item-button-icon {
-        height: 65px;
-        width: 55px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-}
-
-.detail-page-content-main-info-action-item-button {
-    transition: all 0.3s ease-in-out;
-}
-
-.detail-page-banner-image-overlay-item {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-
-    .detail-page-banner-image-overlay-item-left {
-        height: 50px;
-        width: 40px;
-        display: flex;
-        align-items: center;
-        justify-content: flex-start;
-        color: #a81918;
-    }
-
-    .detail-page-banner-image-overlay-item-right {
-        height: 30px;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: flex-start;
-        margin-right: 12px;
-    }
-
-    .detail-page-banner-image-overlay-item-right-title {
-        font-size: 16px;
-        font-weight: bold;
-        color: white;
-    }
-
-    .detail-page-banner-image-overlay-item-right-subtitle {
-        font-size: 8px;
-        color: #999999;
-    }
-}
-
-.detail-page-content-main-info-action-item-button-1 {
-    color: #9f42c6;
-    border: 1px solid #9f42c6;
-}
-
-.detail-page-content-main-info-action-item-button-1:hover {
-    background-color: #9f42c6;
-    color: white;
-    border: 1px solid #9f42c6;
-}
-
-.detail-page-content-main-info-action-item-button-2 {
-    color: #4a9e86;
-    border: 1px solid #4a9e86;
-}
-
-.detail-page-content-main-info-action-item-button-2:hover {
-    background-color: #4a9e86;
-    color: white;
-    border: 1px solid #4a9e86;
-}
-
-.detail-page-content-main-info-action-item-button-3 {
-    color: #ed6a2e;
-    border: 1px solid #ed6a2e;
-}
-
-.detail-page-content-main-info-action-item-button-3:hover {
-    background-color: #ed6a2e;
-    color: white;
-    border: 1px solid #ed6a2e;
-}
-
-.detail-page-content-main-info-action-item-button-4 {
-    color: #a81918;
-    border: 1px solid #a81918;
-}
-
-.detail-page-content-main-info-action-item-button-4:hover {
-    background-color: #a81918;
-    color: white;
-    border: 1px solid #a81918;
-}
-
-.detail-page-content-main-info-tag-info {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: flex-start;
-    flex-wrap: wrap;
-
-    .detail-page-content-main-info-tag-info-item {
-        font-size: 14px;
-        display: flex;
-        flex-direction: row;
-        margin-right: 12px;
-        margin-bottom: 6px;
-
-        .detail-page-content-main-info-tag-info-item-key {
-            font-weight: bold;
-            color: #999;
-            margin-right: 10px;
-        }
-    }
-}
-
-.detail-page-content-main-info-description {
-    font-size: 14px;
-    margin-top: 18px;
+.see-all-comments-text:hover {
+    color: rgba(0, 0, 0, 0.6);
 }
 </style>

@@ -1,11 +1,19 @@
 <template>
-  <header class="top-0 w-[100vw] z-50 v-header-bg border-b" :class="`v-header-bg-` + position">
-    <div class="flex flex-row justify-between">
-      <div style="color: white">Logo</div>
+  <header class="top-0 w-full z-50 v-header-bg border-b" :class="`v-header-bg-` + position">
+    <div class="mx-auto max-w-7xl px-6 flex flex-row justify-between">
+      <div style="color: white">
+        <div class="v-header-logo"></div>
+      </div>
       <!-- 右侧导航 -->
       <nav class="flex space-x-6">
+        <!-- <div class="v-header-search" @click="handleJumpSearch('all')">
+          <div class="v-header-search-icon">
+            <icon-search size="16" />
+          </div>
+          <input class="v-header-search-input" type="text" placeholder="Search" />
+        </div> -->
         <div v-for="item in navLinks" :key="item.name">
-          <div :href="item.href" :class="{ 'nav-text-active': checkIsActive(item) }"
+          <div :href="item.href" @click="handleJump(item.href)" :class="{ 'nav-text-active': checkIsActive(item) }"
             class="nav-text cursor-pointer text-gray-700 font-bold transition-colors duration-200">
             {{ item.name }}
           </div>
@@ -21,18 +29,23 @@ const route = useRoute()
 const { position } = defineProps<{ position?: 'fixed' | 'sticky' }>()
 
 const headerClass = computed(() => {
-  return [`${position === 'fixed' ? 'fixed' : 'sticky'} top-0 w-[100vw] z-50 v-header-bg border-b`]
+  return [`${position === 'fixed' ? 'fixed' : 'sticky'} top-0 w-full z-50 v-header-bg border-b`]
 })
 
 const navLinks = [
   { name: 'Dashboard', key: 'dashboard', href: '/dashboard' },
-  { name: 'Show', key: 'dashboard', href: '/time/shows/trending' },
-  { name: 'Movie', key: 'dashboard', href: '/time/movies/trending' },
-  { name: 'Person', key: 'dashboard', href: '/time/persons/trending' },
-  { name: 'Calendar', key: 'dashboard', href: '/calendar' },
+  // { name: 'Show', key: 'dashboard', href: '/time/shows/trending' },
+  // { name: 'Movie', key: 'dashboard', href: '/time/movies/trending' },
+  // { name: 'Person', key: 'dashboard', href: '/time/persons/trending' },
+  // { name: 'Calendar', key: 'dashboard', href: '/calendar' },
 ]
 
 const checkIsActive = (item: any) => {
+  if (route.name === 'dashboard') {
+    if (item.name == 'Dashboard') {
+      return true;
+    }
+  }
   if (route.name === 'time-mediaType-type') {
     if (route.params.mediaType === 'shows') {
       if (item.name == 'Show') {
@@ -48,6 +61,13 @@ const checkIsActive = (item: any) => {
   return
 }
 
+const handleJump = (href: string) => {
+    navigateTo(href)
+}
+
+const handleJumpSearch = (mediaType: string = 'all') => {
+    navigateTo('/search/' + mediaType)
+}
 </script>
 
 <style scoped lang="scss">
@@ -62,7 +82,9 @@ const checkIsActive = (item: any) => {
   --color-slate-800: oklch(27.9% 0.041 260.031);
 }
 
-
+.v-header-logo {
+  height: 24px;
+}
 
 .v-header-bg {
   background-color: rgba(4, 9, 24, 0.8);
@@ -87,12 +109,35 @@ const checkIsActive = (item: any) => {
 }
 
 .nav-text-active {
-  color: var(--color-green-400) !important;
+  background: linear-gradient(90deg, #8ea0ff, #f6a5ff);
+  background-clip: text;
+  color: transparent;
 }
 
 
 .nav-text:hover {
   // color: var(--color-green-400);
   color: white;
+}
+.v-header-search {
+  position: relative;
+  .v-header-search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: gray;
+  }
+  .v-header-search-input {
+    outline: none;
+    cursor: pointer;
+    background-color: transparent;
+    color: white;
+    font-size: 16px;
+    padding: 6px 12px;
+    padding-left: 36px;
+    border: 1px solid gray;
+    border-radius: 60px;
+  }
 }
 </style>
