@@ -30,8 +30,7 @@
                 <div class="screenshot-grid"></div>
                 <div class="screenshot-glow"></div>
                 <div class="screenshot-content">
-                  <div class="screenshot-chip"></div>
-                  <p class="screenshot-caption">App 预览占位（可替换为真实截图）</p>
+                  <img src="/preview.jpg" />
                 </div>
               </div>
             </div>
@@ -259,7 +258,7 @@ useHead({
 
 .feature-bullets { display: flex; gap: 24px; margin-top: 18px; padding: 0; list-style: none; color: #ffffff; font-size: 12px; }
 
-.hero-right { position: relative; max-width: 420px; width: 100%; margin: 0 auto; }
+.hero-right { position: relative; max-width: 280px; width: 100%; margin: 0 auto; }
 .hero-accent { position: absolute; z-index: 0; border-radius: 16px; filter: blur(36px); opacity: 0.25; }
 .hero-accent--left { left: -16px; bottom: -16px; width: 96px; height: 96px; background: var(--indigo); }
 .hero-accent--right { right: -16px; top: -16px; width: 96px; height: 96px; background: var(--fuchsia); }
@@ -303,13 +302,15 @@ useHead({
 
 /* Screenshot styles (retained, not Tailwind) */
 .screenshot-shell { border-radius: 16px; padding: 12px; background: var(--panel); border: 1px solid var(--border); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.06); backdrop-filter: blur(6px); }
-.screenshot-container { position: relative; border-radius: 14px; overflow: hidden; background: #000; aspect-ratio: 9 / 16; }
+.screenshot-container { position: relative; border-radius: 14px; overflow: hidden; background: #000; }
 .screenshot-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px); background-size: 24px 24px, 24px 24px; background-position: -1px -1px; opacity: 0.6; }
 .screenshot-glow { position: absolute; inset: -20%; background: radial-gradient(60% 60% at 30% 30%, rgba(99, 102, 241, 0.35), transparent 60%), radial-gradient(50% 50% at 70% 70%, rgba(217, 70, 239, 0.28), transparent 60%), radial-gradient(40% 40% at 50% 50%, rgba(16, 185, 129, 0.22), transparent 60%); filter: blur(30px); animation: float 8s ease-in-out infinite alternate; }
-.screenshot-content { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; color: #ffffff; text-align: center; }
+.screenshot-content { inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; color: #ffffff; text-align: center; }
 .screenshot-chip { width: 64px; height: 64px; border-radius: 50%; background: conic-gradient(from 180deg at 50% 50%, var(--indigo), var(--fuchsia), var(--emerald), var(--indigo)); opacity: 0.6; filter: blur(2px) saturate(1.1); animation: pulse-soft 2.4s ease-in-out infinite; }
 .screenshot-caption { font-size: 12px; line-height: 1.6; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(4px); }
 .screenshot-shell:hover { transform: translateY(-2px); transition: transform 300ms ease, box-shadow 300ms ease; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.08); }
+.screenshot-content {
+}
 
 @keyframes float { 0% { transform: translate3d(0, 0, 0) scale(1); } 100% { transform: translate3d(6px, -6px, 0) scale(1.02); } }
 @keyframes pulse-soft { 0%, 100% { opacity: 0.55; filter: blur(2px); } 50% { opacity: 0.85; filter: blur(1.5px); } }
