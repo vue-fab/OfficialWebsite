@@ -37,10 +37,15 @@ const navLinks = [
   // { name: 'Show', key: 'dashboard', href: '/time/shows/trending' },
   // { name: 'Movie', key: 'dashboard', href: '/time/movies/trending' },
   // { name: 'Person', key: 'dashboard', href: '/time/persons/trending' },
-  // { name: 'Calendar', key: 'dashboard', href: '/calendar' },
+  { name: 'Privacy Policy', key: 'privacy', href: '/privacy' },
 ]
 
 const checkIsActive = (item: any) => {
+  if (route.name === 'privacy') {
+    if (item.name == 'Privacy Policy') {
+      return true;
+    }
+  }
   if (route.name === 'dashboard') {
     if (item.name == 'Dashboard') {
       return true;

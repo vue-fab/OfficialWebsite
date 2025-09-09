@@ -15,7 +15,7 @@
             <p class="subtitle">Discover · Track · Share movies & shows. 一站式发现、追踪与分享，让每一分观影时光都有价值。</p>
             <div class="actions">
               <a href="#download" class="btn btn-primary shadow-md hover:shadow-lg hover:-translate-y-0.5 transition">立即下载</a>
-              <NuxtLink to="/search/tv" class="btn btn-outline hover:-translate-y-0.5 transition">先去逛逛</NuxtLink>
+              <NuxtLink class="btn btn-outline hover:-translate-y-0.5 transition">先去逛逛</NuxtLink>
             </div>
             <ul class="feature-bullets">
               <li><span class="dot small"></span> 无广告</li>
