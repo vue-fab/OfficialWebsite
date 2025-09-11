@@ -10,7 +10,7 @@
         <p class="c0"><span class="c3">When you use the App, we may collect the following information:</span>
         </p>
         <ul class="c2 lst-kix_jmdo6ru21eir-0 start">
-            <li class="c0 c4 li-bullet-0"><span class="c7">Account Information</span><span class="c3">: When you register or log in, we collect your email, username, or third‑party login authorization information.<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">Account Information</span><span class="c3">: When you register or log in, we collect your email, username.<br></span>
             </li>
             <li class="c0 c4 li-bullet-0"><span class="c7">Usage Data</span><span class="c3">: Including the movies/TV shows you mark in the app, your watch progress, ratings, and lists.<br></span>
             </li>
