@@ -3,6 +3,9 @@
     <div class="center-wrap">
       <div class="form-card">
         <h1 class="title">Deactivate Account</h1>
+        <p class="subtitle">
+          Note: We will process your account cancellation request within 15 business days.
+        </p>
 
         <form @submit.prevent="onSubmit" class="form">
           <div class="field">
