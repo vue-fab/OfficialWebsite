@@ -10,9 +10,9 @@
 
         <div class="hero-grid" style="margin-top: 120px;">
           <div class="hero-left">
-            <div class="badge shadow-sm"><span class="dot"></span>New version v1.0 · Available now</div>
+            <div class="badge shadow-sm"><span class="dot"></span>New version v1.0 · Coming Soon</div>
             <h1 class="title tracking-tight">LOMLOM <span class="title-gradient inline-block">your watch companion</span></h1>
-            <p class="subtitle">Discover · Track · Share movies & shows. An all‑in‑one way to discover, track, and share—make every minute of watching count.</p>
+            <p class="subtitle">Discover · Track · Share movies & shows. does not provide streaming content.  only for tracking  your shows & movies.</p>
             <div class="actions">
               <a href="#download" class="btn btn-primary shadow-md hover:shadow-lg hover:-translate-y-0.5 transition">Download now</a>
               <!-- <NuxtLink class="btn btn-outline hover:-translate-y-0.5 transition">Browse first</NuxtLink> -->
@@ -90,15 +90,9 @@
             <!-- </div> -->
           <!-- </div> -->
 
-          <div class="card direct transition-shadow hover:shadow-lg">
-            <div>
-              <h3 class="card-title">Direct Download</h3>
-              <p class="card-desc">On desktop? Use the buttons below to send to your phone or download directly.</p>
-            </div>
+          <div>
             <div class="actions wrap" style="cursor: pointer">
               <div @click="showComingSoon" class="btn btn-success shadow-sm">Get it on Google Play</div>
-              <!-- <a href="#" class="btn btn-indigo shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">Download on iOS</a> -->
-              <!-- <NuxtLink to="/search/tv" class="btn btn-outline hover:-translate-y-0.5 transition">Try the web version now</NuxtLink> -->
             </div>
             <transition name="slide-up">
               <div v-if="comingSoon" class="coming-soon-overlay" @click="comingSoon = false">
@@ -140,13 +134,6 @@
 
       <!-- Footer CTA -->
       <section class="section footer-cta">
-        <div class="cta-box shadow-xl ring-1 ring-white/10">
-          <h3>Ready to start your watch journey?</h3>
-          <p>Free to use—explore most features without logging in.</p>
-          <div class="actions center">
-            <a href="#download" class="btn btn-contrast shadow-md hover:shadow-lg hover:-translate-y-0.5 transition">Download now</a>
-          </div>
-        </div>
         <footer class="footer"> 2025 LOMLOM. All rights reserved.</footer>
       </section>
     </div>
