@@ -38,6 +38,7 @@ const navLinks = [
   // { name: 'Movie', key: 'dashboard', href: '/time/movies/trending' },
   // { name: 'Person', key: 'dashboard', href: '/time/persons/trending' },
   { name: 'Privacy Policy', key: 'privacy', href: '/privacy' },
+  { name: 'Deactivate account', key: 'DeactivateAccount', href: '/deactivate-account' },
 ]
 
 const checkIsActive = (item: any) => {
@@ -61,6 +62,11 @@ const checkIsActive = (item: any) => {
       if (item.name == 'Movie') {
         return true
       }
+    }
+  }
+  if (route.name === 'deactivate-account') {
+    if (item.name == 'Deactivate account') {
+      return true
     }
   }
   return
