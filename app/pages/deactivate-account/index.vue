@@ -3,9 +3,6 @@
     <div class="center-wrap">
       <div class="form-card">
         <h1 class="title">Deactivate Account</h1>
-        <p class="subtitle">
-          Note: We will process your account cancellation request within 15 business days.
-        </p>
 
         <form @submit.prevent="onSubmit" class="form">
           <div class="field">
@@ -62,6 +59,9 @@
       <div class="modal__dialog">
         <div class="modal__icon">✓</div>
         <h2 class="modal__title">Deactivation Successful</h2>
+        <p class="subtitle">
+          Note: We will process your account cancellation request within 15 business days.
+        </p>
         <div class="modal__actions">
           <button type="button" class="btn" @click="successVisible = false">Got it</button>
         </div>
