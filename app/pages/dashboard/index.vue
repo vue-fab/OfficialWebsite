@@ -10,17 +10,17 @@
 
         <div class="hero-grid" style="margin-top: 120px;">
           <div class="hero-left">
-            <div class="badge shadow-sm"><span class="dot"></span>新版本 v1.0 · 现在可下载</div>
-            <h1 class="title tracking-tight">LOMLOM <span class="title-gradient inline-block">你的观影管家</span></h1>
-            <p class="subtitle">Discover · Track · Share movies & shows. 一站式发现、追踪与分享，让每一分观影时光都有价值。</p>
+            <div class="badge shadow-sm"><span class="dot"></span>New version v1.0 · Available now</div>
+            <h1 class="title tracking-tight">LOMLOM <span class="title-gradient inline-block">your watch companion</span></h1>
+            <p class="subtitle">Discover · Track · Share movies & shows. An all‑in‑one way to discover, track, and share—make every minute of watching count.</p>
             <div class="actions">
-              <a href="#download" class="btn btn-primary shadow-md hover:shadow-lg hover:-translate-y-0.5 transition">立即下载</a>
-              <NuxtLink class="btn btn-outline hover:-translate-y-0.5 transition">先去逛逛</NuxtLink>
+              <a href="#download" class="btn btn-primary shadow-md hover:shadow-lg hover:-translate-y-0.5 transition">Download now</a>
+              <!-- <NuxtLink class="btn btn-outline hover:-translate-y-0.5 transition">Browse first</NuxtLink> -->
             </div>
             <ul class="feature-bullets">
-              <li><span class="dot small"></span> 无广告</li>
-              <li><span class="dot small"></span> 免费使用</li>
-              <li><span class="dot small"></span> 响应式设计</li>
+              <li><span class="dot small"></span> No ads</li>
+              <li><span class="dot small"></span> Free to use</li>
+              <li><span class="dot small"></span> Responsive design</li>
             </ul>
           </div>
 
@@ -42,32 +42,32 @@
 
       <!-- Features -->
       <section class="section features">
-        <h2 class="section-title">核心特性</h2>
-        <p class="section-subtitle">让内容发现与时间管理合二为一。</p>
+        <h2 class="section-title">Key Features</h2>
+        <p class="section-subtitle">Bring content discovery and time management together.</p>
         <div class="cards">
           <div class="card transition-shadow hover:shadow-lg">
-            <h3 class="card-title">智能日程</h3>
-            <p class="card-desc">自动同步热播时间，不错过任何一集。</p>
+            <h3 class="card-title">Smart Schedule</h3>
+            <p class="card-desc">Auto-sync airing times so you never miss an episode.</p>
           </div>
           <div class="card transition-shadow hover:shadow-lg">
-            <h3 class="card-title">精准搜索</h3>
-            <p class="card-desc">按类型、年份、评分等维度快速定位内容。</p>
+            <h3 class="card-title">Advanced Search</h3>
+            <p class="card-desc">Filter by genre, year, rating, and more to find content fast.</p>
           </div>
           <div class="card transition-shadow hover:shadow-lg">
-            <h3 class="card-title">个性化推荐</h3>
-            <p class="card-desc">根据你的观看记录与偏好，推荐更懂你的内容。</p>
+            <h3 class="card-title">Personalized Recommendations</h3>
+            <p class="card-desc">Recommendations based on your history and preferences.</p>
           </div>
           <div class="card transition-shadow hover:shadow-lg">
-            <h3 class="card-title">多维度排序</h3>
-            <p class="card-desc">按热度、评分、最新更新等多种方式查看。</p>
+            <h3 class="card-title">Multi‑dimensional Sorting</h3>
+            <p class="card-desc">View by popularity, rating, latest updates, and more.</p>
           </div>
           <div class="card transition-shadow hover:shadow-lg">
-            <h3 class="card-title">跨端体验</h3>
-            <p class="card-desc">桌面与移动端一致体验，数据云端同步。</p>
+            <h3 class="card-title">Cross‑platform Experience</h3>
+            <p class="card-desc">Consistent across desktop and mobile, with cloud sync.</p>
           </div>
           <div class="card transition-shadow hover:shadow-lg">
-            <h3 class="card-title">隐私保护</h3>
-            <p class="card-desc">最小化数据收集，支持本地优先。</p>
+            <h3 class="card-title">Privacy‑first</h3>
+            <p class="card-desc">Minimal data collection with local‑first support.</p>
           </div>
         </div>
       </section>
@@ -75,60 +75,65 @@
       <!-- Download -->
       <section id="download" class="section download">
         <div class="download-grid">
-          <div class="card qr transition-shadow hover:shadow-lg">
-            <h3 class="card-title">扫码下载</h3>
-            <p class="card-desc">用手机扫描二维码，快速安装应用。</p>
-            <div class="qr-items">
-              <div class="qr-item">
+          <!-- <div class="card qr transition-shadow hover:shadow-lg"> -->
+            <!-- <h3 class="card-title">Scan to Download</h3> -->
+            <!-- <p class="card-desc">Scan the QR code with your phone to install quickly.</p> -->
+            <!-- <div class="qr-items"> -->
+              <!-- <div class="qr-item"> -->
                 <!-- <img src="/qr-android.png" alt="Android QR" class="qr-image" /> -->
-                <p class="qr-caption">Android 下载</p>
-              </div>
-              <div class="qr-item">
+                <!-- <p class="qr-caption">Download for Android</p> -->
+              <!-- </div> -->
+              <!-- <div class="qr-item"> -->
                 <!-- <img src="/qr-ios.png" alt="iOS QR" class="qr-image" /> -->
-                <p class="qr-caption">iOS 下载</p>
-              </div>
-            </div>
-          </div>
+                <!-- <p class="qr-caption">Download for iOS</p> -->
+              <!-- </div> -->
+            <!-- </div> -->
+          <!-- </div> -->
 
           <div class="card direct transition-shadow hover:shadow-lg">
             <div>
-              <h3 class="card-title">直接下载</h3>
-              <p class="card-desc">如果你在桌面浏览器，使用下面的按钮发送到手机或直接下载。</p>
+              <h3 class="card-title">Direct Download</h3>
+              <p class="card-desc">On desktop? Use the buttons below to send to your phone or download directly.</p>
             </div>
-            <div class="actions wrap">
-              <a href="#" class="btn btn-success shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">Get it on Android</a>
-              <a href="#" class="btn btn-indigo shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">Download on iOS</a>
-              <NuxtLink to="/search/tv" class="btn btn-outline hover:-translate-y-0.5 transition">立即体验网页版</NuxtLink>
+            <div class="actions wrap" style="cursor: pointer">
+              <div @click="showComingSoon" class="btn btn-success shadow-sm">Get it on Google Play</div>
+              <!-- <a href="#" class="btn btn-indigo shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">Download on iOS</a> -->
+              <!-- <NuxtLink to="/search/tv" class="btn btn-outline hover:-translate-y-0.5 transition">Try the web version now</NuxtLink> -->
             </div>
+            <transition name="slide-up">
+              <div v-if="comingSoon" class="coming-soon-overlay" @click="comingSoon = false">
+                <span>Coming Soon</span>
+              </div>
+            </transition>
           </div>
         </div>
       </section>
 
       <!-- Testimonials -->
       <section class="section testimonials">
-        <h3 class="section-title">用户怎么说</h3>
+        <h3 class="section-title">What users say</h3>
         <div class="cards cards--3">
-          <blockquote class="quote backdrop-blur">“界面很干净，追番提醒很准，再也不怕错过。”</blockquote>
-          <blockquote class="quote backdrop-blur">“搜索和过滤很强大，几秒就能找到想看的片子。”</blockquote>
-          <blockquote class="quote backdrop-blur">“与朋友分享清单很方便，一起看更有乐趣。”</blockquote>
+          <blockquote class="quote backdrop-blur">“Clean interface and timely reminders—I never miss an episode.”</blockquote>
+          <blockquote class="quote backdrop-blur">“Powerful search and filters—find what I want in seconds.”</blockquote>
+          <blockquote class="quote backdrop-blur">“Sharing lists with friends is easy—watching together is more fun.”</blockquote>
         </div>
       </section>
 
       <!-- FAQ -->
       <section class="section faq">
-        <h3 class="section-title">常见问题</h3>
+        <h3 class="section-title">FAQ</h3>
         <div class="faq-list">
           <details class="faq-item transition-colors hover:bg-white/10">
-            <summary>是否完全免费？</summary>
-            <p>是的，LOMLOM 提供核心功能的免费使用。</p>
+            <summary>Is it completely free?</summary>
+            <p>Yes. LOMLOM offers its core features for free.</p>
           </details>
           <details class="faq-item transition-colors hover:bg-white/10">
-            <summary>支持哪些平台？</summary>
-            <p>目前支持 iOS、Android，并提供网页端体验。</p>
+            <summary>Which platforms are supported?</summary>
+            <p>Currently supports iOS and Android, and provides a web experience.</p>
           </details>
           <details class="faq-item transition-colors hover:bg-white/10">
-            <summary>数据如何同步？</summary>
-            <p>登录后数据云端同步，未登录也可本地使用。</p>
+            <summary>How does data sync work?</summary>
+            <p>After logging in, data syncs to the cloud; without login, you can still use it locally.</p>
           </details>
         </div>
       </section>
@@ -136,10 +141,10 @@
       <!-- Footer CTA -->
       <section class="section footer-cta">
         <div class="cta-box shadow-xl ring-1 ring-white/10">
-          <h3>准备好开启你的观影之旅了吗？</h3>
-          <p>免费使用，无需登录即可探索大部分功能。</p>
+          <h3>Ready to start your watch journey?</h3>
+          <p>Free to use—explore most features without logging in.</p>
           <div class="actions center">
-            <a href="#download" class="btn btn-contrast shadow-md hover:shadow-lg hover:-translate-y-0.5 transition">立即下载</a>
+            <a href="#download" class="btn btn-contrast shadow-md hover:shadow-lg hover:-translate-y-0.5 transition">Download now</a>
           </div>
         </div>
         <footer class="footer"> 2025 LOMLOM. All rights reserved.</footer>
@@ -149,6 +154,14 @@
 </template>
 
 <script setup lang="ts">
+import { ref } from 'vue'
+
+const comingSoon = ref(false)
+const showComingSoon = () => {
+  comingSoon.value = true
+  // Auto-hide after 2 seconds
+  window.setTimeout(() => { comingSoon.value = false }, 2000)
+}
 useHead({
     title: 'LOMLOM - App Download | Discover · Track · Share',
     meta: [
@@ -208,16 +221,6 @@ useHead({
 .section { padding: 64px 0; position: relative; }
 .section + .section { padding-top: 72px; }
 /* Section gradient divider */
-.section + .section::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, rgba(99,102,241,0) 0%, rgba(99,102,241,0.35) 20%, rgba(217,70,239,0.35) 50%, rgba(16,185,129,0.35) 80%, rgba(16,185,129,0) 100%);
-  opacity: .8;
-}
 
 /* Hero */
 .hero { position: relative; overflow: visible; }
@@ -274,7 +277,6 @@ useHead({
 @media (min-width: 768px){ .cards--3 { grid-template-columns: 1fr 1fr 1fr; } }
 
 .card { position: relative; border-radius: 16px; border: 1px solid var(--border); background: var(--panel); padding: 24px; transition: background .2s ease, transform .2s ease, box-shadow .2s ease; overflow: hidden; }
-.card::before { content: ""; position: absolute; inset: -1px; border-radius: 18px; padding: 1px; background: linear-gradient(135deg, rgba(99,102,241,0.6), rgba(217,70,239,0.6), rgba(16,185,129,0.6)); mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
 .card:hover { background: rgba(255,255,255,0.09); transform: translateY(-3px); box-shadow: 0 16px 40px rgba(0,0,0,0.35); }
 .card-title { font-size: 18px; font-weight: 600; }
 .card-desc { margin-top: 8px; font-size: 14px; color: var(--text); }
@@ -282,7 +284,7 @@ useHead({
 .quote { border-radius: 16px; border: 1px solid var(--border); background: rgba(255,255,255,0.06); padding: 24px; font-size: 14px; color: #ffffff; backdrop-filter: blur(8px); box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
 
 /* Download */
-.download-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.download-grid { display: flex; justify-content: center; align-items: center; }
 @media (min-width: 768px){ .download-grid { grid-template-columns: 1fr 1fr; } }
 .qr-items { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 16px; justify-content: center; }
 .qr-item { display: flex; flex-direction: column; align-items: center; }
@@ -318,5 +320,26 @@ useHead({
   0% { transform: translate(0,0) scale(1) rotate(0deg); }
   50% { transform: translate(12px,-10px) scale(1.05) rotate(8deg); }
   100% { transform: translate(-6px,6px) scale(1) rotate(-4deg); }
+}
+
+/* Slide-up transition for Coming Soon overlay */
+.slide-up-enter-active, .slide-up-leave-active { transition: transform .25s ease, opacity .25s ease; }
+.slide-up-enter-from, .slide-up-leave-to { transform: translateY(12px); opacity: 0; }
+
+/* Floating overlay styling */
+.coming-soon-overlay {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  padding: 12px 16px;
+  border-radius: 12px;
+  text-align: center;
+  color: #ffffff;
+  background: rgba(0,0,0,0.65);
+  border: 1px solid var(--border);
+  box-shadow: 0 14px 36px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.08);
+  backdrop-filter: blur(6px);
 }
 </style>

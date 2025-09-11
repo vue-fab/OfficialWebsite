@@ -1,125 +1,91 @@
 <template>
     <div class="privacy-page">
-        <h1 class="c8" id="h.kkio5plu7z2a"><span class="c7 c11">LOMLOM &#38544;&#31169;&#21327;&#35758;</span></h1>
-        <p class="c0"><span
-                class="c10 c7">&#26368;&#21518;&#26356;&#26032;&#26085;&#26399;&#65306;2025&#24180;9&#26376;</span></p>
-        <p class="c0"><span>&#24863;&#35874;&#24744;&#20351;&#29992; </span><span class="c7">LOMLOM &ndash;
-                &#20320;&#30340;&#35266;&#24433;&#31649;&#23478;</span><span
-                class="c3">&#65288;&#19979;&#31216;&ldquo;&#26412;&#24212;&#29992;&rdquo;&#65289;&#12290;&#25105;&#20204;&#38750;&#24120;&#37325;&#35270;&#24744;&#30340;&#38544;&#31169;&#19982;&#25968;&#25454;&#23433;&#20840;&#12290;&#26412;&#38544;&#31169;&#21327;&#35758;&#26088;&#22312;&#35828;&#26126;&#25105;&#20204;&#22914;&#20309;&#25910;&#38598;&#12289;&#20351;&#29992;&#12289;&#23384;&#20648;&#19982;&#20445;&#25252;&#24744;&#30340;&#20449;&#24687;&#12290;</span>
+        <h1 class="c8" id="h.kkio5plu7z2a"><span class="c7 c11">LOMLOM Privacy Policy</span></h1>
+        <p class="c0"><span class="c10 c7">Last Updated: September 2025</span></p>
+        <p class="c0"><span>Thank you for using </span><span class="c7">LOMLOM – your watch companion</span><span class="c3"> (the “App”). We highly value your privacy and data security. This Privacy Policy explains how we collect, use, store, and protect your information.</span>
         </p>
         <hr>
         <p class="c5"><span class="c3"></span></p>
-        <h2 class="c6" id="h.8z1kb544txdd"><span class="c1">1.
-                &#25105;&#20204;&#25910;&#38598;&#30340;&#20449;&#24687;</span></h2>
-        <p class="c0"><span
-                class="c3">&#22312;&#20351;&#29992;&#26412;&#24212;&#29992;&#26102;&#65292;&#25105;&#20204;&#21487;&#33021;&#20250;&#25910;&#38598;&#20197;&#19979;&#20449;&#24687;&#65306;</span>
+        <h2 class="c6" id="h.8z1kb544txdd"><span class="c1">1. Information We Collect</span></h2>
+        <p class="c0"><span class="c3">When you use the App, we may collect the following information:</span>
         </p>
         <ul class="c2 lst-kix_jmdo6ru21eir-0 start">
-            <li class="c0 c4 li-bullet-0"><span class="c7">&#36134;&#25143;&#20449;&#24687;</span><span
-                    class="c3">&#65306;&#24403;&#24744;&#27880;&#20876;&#25110;&#30331;&#24405;&#26102;&#65292;&#25105;&#20204;&#20250;&#25910;&#38598;&#37038;&#31665;&#12289;&#29992;&#25143;&#21517;&#25110;&#31532;&#19977;&#26041;&#30331;&#24405;&#25480;&#26435;&#20449;&#24687;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">Account Information</span><span class="c3">: When you register or log in, we collect your email, username, or third‑party login authorization information.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span class="c7">&#20351;&#29992;&#25968;&#25454;</span><span
-                    class="c3">&#65306;&#21253;&#25324;&#24744;&#22312;&#24212;&#29992;&#20013;&#26631;&#35760;&#30340;&#30005;&#24433;/&#21095;&#38598;&#12289;&#36861;&#36394;&#36827;&#24230;&#12289;&#35780;&#20998;&#19982;&#28165;&#21333;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">Usage Data</span><span class="c3">: Including the movies/TV shows you mark in the app, your watch progress, ratings, and lists.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span class="c7">&#35774;&#22791;&#20449;&#24687;</span><span
-                    class="c3">&#65306;&#22914;&#35774;&#22791;&#22411;&#21495;&#12289;&#25805;&#20316;&#31995;&#32479;&#29256;&#26412;&#65292;&#29992;&#20110;&#20248;&#21270;&#20307;&#39564;&#19982;&#25490;&#26597;&#38382;&#39064;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">Device Information</span><span class="c3">: Such as device model and operating system version, used to optimize the experience and troubleshoot issues.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span class="c7">&#26412;&#22320;&#23384;&#20648;</span><span
-                    class="c3">&#65306;&#26410;&#30331;&#24405;&#29366;&#24577;&#19979;&#30340;&#25968;&#25454;&#20250;&#20165;&#23384;&#20648;&#22312;&#24744;&#26412;&#22320;&#35774;&#22791;&#20013;&#65292;&#19981;&#20250;&#19978;&#20256;&#20113;&#31471;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">Local Storage</span><span class="c3">: When you are not logged in, data is stored only on your local device and will not be uploaded to the cloud.<br></span>
             </li>
         </ul>
         <hr>
         <p class="c5"><span class="c3"></span></p>
-        <h2 class="c6" id="h.7wpya05ffrz"><span class="c1">2.
-                &#25105;&#20204;&#22914;&#20309;&#20351;&#29992;&#20449;&#24687;</span></h2>
-        <p class="c0"><span
-                class="c3">&#25105;&#20204;&#25910;&#38598;&#30340;&#20449;&#24687;&#23558;&#29992;&#20110;&#65306;</span>
+        <h2 class="c6" id="h.7wpya05ffrz"><span class="c1">2. How We Use Information</span></h2>
+        <p class="c0"><span class="c3">We use the information we collect to:</span>
         </p>
         <ul class="c2 lst-kix_jzv0ylnje0a5-0 start">
-            <li class="c0 c4 li-bullet-0"><span>&#25552;&#20379; </span><span class="c7">Discover &middot; Track
-                    &middot; Share</span><span
-                    class="c3">&nbsp;&#30340;&#26680;&#24515;&#21151;&#33021;&#12290;<br></span></li>
-            <li class="c0 c4 li-bullet-0"><span
-                    class="c3">&#21516;&#27493;&#24744;&#30340;&#35266;&#24433;&#25968;&#25454;&#65292;&#30830;&#20445;&#22312;
-                    iOS&#12289;Android
-                    &#21644;&#32593;&#39029;&#31471;&#20445;&#25345;&#19968;&#33268;&#12290;<br></span></li>
-            <li class="c0 c4 li-bullet-0"><span
-                    class="c3">&#25913;&#36827;&#20135;&#21697;&#20307;&#39564;&#65292;&#21253;&#25324;&#25512;&#33616;&#20869;&#23481;&#12289;&#32479;&#35745;&#20351;&#29992;&#24773;&#20917;&#21644;&#20462;&#22797;&#38382;&#39064;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span>Provide the core features of </span><span class="c7">Discover &middot; Track &middot; Share</span><span class="c3">.<br></span></li>
+            <li class="c0 c4 li-bullet-0"><span class="c3">Sync your viewing data to ensure consistency across iOS, Android, and the web.<br></span></li>
+            <li class="c0 c4 li-bullet-0"><span class="c3">Improve product experience, including recommending content, analyzing usage, and fixing issues.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span
-                    class="c3">&#22312;&#33719;&#24471;&#25480;&#26435;&#30340;&#24773;&#20917;&#19979;&#65292;&#20026;&#24744;&#25552;&#20379;&#20010;&#24615;&#21270;&#25512;&#33616;&#21644;&#36890;&#30693;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c3">With your authorization, provide personalized recommendations and notifications.<br></span>
             </li>
         </ul>
         <hr>
         <p class="c5"><span class="c3"></span></p>
-        <h2 class="c6" id="h.5kvwgd1ybvj0"><span class="c1">3.
-                &#25968;&#25454;&#30340;&#23384;&#20648;&#19982;&#21516;&#27493;</span></h2>
+        <h2 class="c6" id="h.5kvwgd1ybvj0"><span class="c1">3. Data Storage and Sync</span></h2>
         <ul class="c2 lst-kix_p0kmvpyr6msr-0 start">
-            <li class="c0 c4 li-bullet-0"><span class="c7">&#30331;&#24405;&#21518;</span><span
-                    class="c3">&#65306;&#24744;&#30340;&#25968;&#25454;&#20250;&#21152;&#23494;&#23384;&#20648;&#22312;&#20113;&#31471;&#26381;&#21153;&#22120;&#65292;&#25903;&#25345;&#36328;&#24179;&#21488;&#21516;&#27493;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">After logging in</span><span class="c3">: Your data will be encrypted and stored on cloud servers, supporting cross‑platform synchronization.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span class="c7">&#26410;&#30331;&#24405;&#26102;</span><span
-                    class="c3">&#65306;&#25968;&#25454;&#20165;&#20445;&#23384;&#22312;&#26412;&#22320;&#35774;&#22791;&#20013;&#65292;&#25105;&#20204;&#19981;&#20250;&#25910;&#38598;&#25110;&#19978;&#20256;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">When not logged in</span><span class="c3">: Data is stored only on your local device; we do not collect or upload it.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span
-                    class="c3">&#25105;&#20204;&#19981;&#20250;&#20986;&#21806;&#25110;&#20986;&#31199;&#24744;&#30340;&#20010;&#20154;&#25968;&#25454;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c3">We do not sell or rent your personal data.<br></span>
             </li>
         </ul>
         <hr>
         <p class="c5"><span class="c3"></span></p>
-        <h2 class="c6" id="h.hermeaj043p9"><span class="c1">4.
-                &#25968;&#25454;&#30340;&#20998;&#20139;&#19982;&#25259;&#38706;</span></h2>
-        <p class="c0"><span class="c3">&#25105;&#20204;&#25215;&#35834;&#65306;</span></p>
+        <h2 class="c6" id="h.hermeaj043p9"><span class="c1">4. Data Sharing and Disclosure</span></h2>
+        <p class="c0"><span class="c3">We promise:</span></p>
         <ul class="c2 lst-kix_h16kbw2ri07y-0 start">
-            <li class="c0 c4 li-bullet-0"><span
-                    class="c3">&#19981;&#20250;&#21521;&#31532;&#19977;&#26041;&#20986;&#21806;&#24744;&#30340;&#20010;&#20154;&#20449;&#24687;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c3">We will not sell your personal information to third parties.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span
-                    class="c3">&#20165;&#22312;&#31526;&#21512;&#27861;&#24459;&#27861;&#35268;&#12289;&#32500;&#25252;&#21512;&#27861;&#26435;&#30410;&#25110;&#33719;&#24471;&#24744;&#26126;&#30830;&#21516;&#24847;&#30340;&#24773;&#20917;&#19979;&#65292;&#25165;&#20250;&#20849;&#20139;&#25968;&#25454;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c3">We will only share data when required by laws/regulations, to protect legitimate rights and interests, or with your explicit consent.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span
-                    class="c3">&#22312;&#38656;&#35201;&#20351;&#29992;&#31532;&#19977;&#26041;&#26381;&#21153;&#65288;&#22914;&#20113;&#23384;&#20648;&#12289;&#20998;&#26512;&#24037;&#20855;&#65289;&#26102;&#65292;&#25105;&#20204;&#20250;&#23613;&#37327;&#36873;&#25321;&#21512;&#35268;&#26381;&#21153;&#21830;&#24182;&#37319;&#21462;&#24517;&#35201;&#20445;&#25252;&#25514;&#26045;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c3">When third‑party services are needed (such as cloud storage or analytics tools), we will select compliant providers and take necessary protective measures.<br></span>
             </li>
         </ul>
         <hr>
         <p class="c5"><span class="c3"></span></p>
-        <h2 class="c6" id="h.71x0xr3tcqbk"><span class="c1">5. &#29992;&#25143;&#26435;&#21033;</span></h2>
-        <p class="c0"><span class="c3">&#24744;&#25317;&#26377;&#20197;&#19979;&#26435;&#21033;&#65306;</span></p>
+        <h2 class="c6" id="h.71x0xr3tcqbk"><span class="c1">5. Your Rights</span></h2>
+        <p class="c0"><span class="c3">You have the following rights:</span></p>
         <ul class="c2 lst-kix_yy30sqmkm4av-0 start">
-            <li class="c0 c4 li-bullet-0"><span class="c7">&#35775;&#38382;&#19982;&#20462;&#25913;</span><span
-                    class="c3">&#65306;&#21487;&#38543;&#26102;&#22312;&#24212;&#29992;&#20013;&#26597;&#30475;&#25110;&#20462;&#25913;&#24744;&#30340;&#20010;&#20154;&#20449;&#24687;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">Access and Rectification</span><span class="c3">: You can view or modify your personal information in the app at any time.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span class="c7">&#21024;&#38500;</span><span
-                    class="c3">&#65306;&#24744;&#21487;&#36873;&#25321;&#27880;&#38144;&#36134;&#25143;&#65292;&#23626;&#26102;&#25105;&#20204;&#23558;&#21024;&#38500;&#24744;&#30340;&#20113;&#31471;&#25968;&#25454;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">Deletion</span><span class="c3">: You may choose to cancel your account, after which we will delete your cloud data.<br></span>
             </li>
-            <li class="c0 c4 li-bullet-0"><span class="c7">&#25764;&#22238;&#21516;&#24847;</span><span
-                    class="c3">&#65306;&#24744;&#21487;&#22312;&#35774;&#32622;&#20013;&#20851;&#38381;&#37096;&#20998;&#21151;&#33021;&#30340;&#26435;&#38480;&#65288;&#22914;&#36890;&#30693;&#12289;&#23384;&#20648;&#65289;&#12290;<br></span>
+            <li class="c0 c4 li-bullet-0"><span class="c7">Withdraw Consent</span><span class="c3">: You can turn off permissions for certain features (such as notifications or storage) in Settings.<br></span>
             </li>
         </ul>
         <hr>
         <p class="c5"><span class="c3"></span></p>
-        <h2 class="c6" id="h.hpg4t7d6paqq"><span class="c1">6. &#23433;&#20840;&#25514;&#26045;</span></h2>
-        <p class="c0"><span
-                class="c3">&#25105;&#20204;&#37319;&#29992;&#21512;&#29702;&#30340;&#25216;&#26415;&#25163;&#27573;&#65288;&#22914;&#21152;&#23494;&#20256;&#36755;&#12289;&#35775;&#38382;&#25511;&#21046;&#65289;&#20445;&#25252;&#24744;&#30340;&#25968;&#25454;&#12290;&#20294;&#35831;&#24744;&#29702;&#35299;&#65292;&#20219;&#20309;&#20114;&#32852;&#32593;&#26381;&#21153;&#37117;&#26080;&#27861;&#20445;&#35777;
-                100% &#23433;&#20840;&#12290;</span></p>
+        <h2 class="c6" id="h.hpg4t7d6paqq"><span class="c1">6. Security Measures</span></h2>
+        <p class="c0"><span class="c3">We use reasonable technical measures (such as encrypted transmission and access control) to protect your data. However, please understand that no internet service can guarantee 100% security.</span></p>
         <hr>
         <p class="c5"><span class="c3"></span></p>
-        <h2 class="c6" id="h.ehp440uckwt7"><span class="c1">7. &#20799;&#31461;&#38544;&#31169;</span></h2>
-        <p class="c0"><span>&#26412;&#24212;&#29992;&#38754;&#21521; </span><span class="c7">13
-                &#23681;&#21450;&#20197;&#19978;&#29992;&#25143;</span><span
-                class="c3">&#12290;&#22914;&#25105;&#20204;&#21457;&#29616;&#26410;&#25104;&#24180;&#29992;&#25143;&#26410;&#32463;&#30417;&#25252;&#20154;&#21516;&#24847;&#20351;&#29992;&#26412;&#24212;&#29992;&#65292;&#25105;&#20204;&#23558;&#37319;&#21462;&#25514;&#26045;&#21024;&#38500;&#30456;&#20851;&#25968;&#25454;&#12290;</span>
+        <h2 class="c6" id="h.ehp440uckwt7"><span class="c1">7. Children’s Privacy</span></h2>
+        <p class="c0"><span>This App is intended for </span><span class="c7">users aged 13 and above</span><span class="c3">. If we discover that a minor is using the App without guardian consent, we will take steps to delete the relevant data.</span>
         </p>
         <hr>
         <p class="c5"><span class="c3"></span></p>
-        <h2 class="c6" id="h.cun6pie3w9p1"><span class="c1">8. &#21327;&#35758;&#26356;&#26032;</span></h2>
-        <p class="c0"><span
-                class="c3">&#25105;&#20204;&#21487;&#33021;&#20250;&#26681;&#25454;&#19994;&#21153;&#19982;&#27861;&#24459;&#30340;&#21464;&#21270;&#26356;&#26032;&#38544;&#31169;&#21327;&#35758;&#65292;&#26356;&#26032;&#21518;&#23558;&#22312;&#24212;&#29992;&#25110;&#23448;&#32593;&#26174;&#33879;&#20301;&#32622;&#25552;&#31034;&#12290;</span>
+        <h2 class="c6" id="h.cun6pie3w9p1"><span class="c1">8. Changes to This Policy</span></h2>
+        <p class="c0"><span class="c3">We may update this Privacy Policy in response to business or legal changes. After an update, we will display a notice in the App or on our official website.</span>
         </p>
         <hr>
         <p class="c5"><span class="c3"></span></p>
-        <h2 class="c6" id="h.ytqvtmlsjbhw"><span class="c1">9. &#32852;&#31995;&#25105;&#20204;</span></h2>
+        <h2 class="c6" id="h.ytqvtmlsjbhw"><span class="c1">9. Contact Us</span></h2>
         <p class="c0">
-            <span>&#22914;&#24744;&#23545;&#26412;&#38544;&#31169;&#21327;&#35758;&#26377;&#20219;&#20309;&#38382;&#39064;&#65292;&#35831;&#36890;&#36807;&#20197;&#19979;&#26041;&#24335;&#32852;&#31995;&#25105;&#20204;&#65306;<br>
+            <span>If you have any questions about this Privacy Policy, please contact us:<br>
                 &#128231; </span><span class="c7 c10">support@lomlom.app</span></p>
         <p class="c5"><span class="c3"></span></p>
     </div>
